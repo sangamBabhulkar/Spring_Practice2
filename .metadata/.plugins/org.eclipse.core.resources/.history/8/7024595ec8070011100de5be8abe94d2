@@ -1,0 +1,19 @@
+package com.itp.testor;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class WishMessageGenerator {
+
+  public static void main(String[] args) {
+    ApplicationContext ctx = new ClassPathXmlApplicationContext("com/itp/cfgs/applicationContext.xml");
+        
+    Object obj = ctx.getBean("wmg");
+    
+    WishMessageGenerator generator = (WishMessageGenerator)obj;
+    String msg = generator.
+    System.out.println(msg);
+
+  }
+
+}

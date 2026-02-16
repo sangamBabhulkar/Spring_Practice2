@@ -1,0 +1,24 @@
+package com.itp.beans;
+
+import java.time.LocalTime;
+
+public class WishMessageGenerator{
+//HAS A PROPERTY
+private LocalTime time; 
+
+//setter method
+public setTime(LocalTime time){
+this.time=time;
+
+}
+public String generateWishMessage(String user){
+//get current hour of the day
+int hour=time.getHour();
+if(hour<12)
+return "good morning::"+user;
+else if(hour<16)
+else if(hour<20)
+else
+
+}
+}

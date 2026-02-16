@@ -1,0 +1,9 @@
+<beans>
+<!-- dependent spring bean cfgs-->
+<bean id="ltime" classs="java.time.LocalTime" factory-method="now"/>
+
+
+<!--target spring bean class cfgs-->
+<bean id="wmg" class="com.nt.sbeans.WishMessageGenerator">
+	<property name="time" ref="ltime"/>
+</beans>

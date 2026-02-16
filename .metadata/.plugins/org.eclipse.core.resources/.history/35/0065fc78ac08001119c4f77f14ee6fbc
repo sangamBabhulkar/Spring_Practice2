@@ -1,0 +1,17 @@
+package com.itp.testor;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import com.itp.Appconfig.*;
+
+public class WeekTestor {
+
+  public static void main(String[] args) {
+	  AnnotationConfigApplicationContext ctx = new AnnotationConfigApplicationContext(AppConfig.class);
+	  WeekDayFinder finder = ctx.getBean("wdf",WeekDayFinder.class);
+	  String msg = finder.showGReetingMsg("sangam");
+	  System.out.println(msg);
+	  ctx.close();
+	  
+  }
+
+}

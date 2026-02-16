@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.itp.beans.WishMessageGenerator"/>
+    <fullyQualifiedTypeName name="org.springframework.beans.BeansException"/>
+    <fullyQualifiedTypeName name="com.itp.beans.SeasonFinder"/>
+    <fullyQualifiedTypeName name="java.time.LocalDate"/>
+    <fullyQualifiedTypeName name="com.itp.resource.SpringConfigFile"/>
+    <fullyQualifiedTypeName name="com.itp.resource.ConfigurationFile"/>
+    <fullyQualifiedTypeName name="org.springframework.context.ApplicationContext"/>
+</qualifiedTypeNameHistroy>

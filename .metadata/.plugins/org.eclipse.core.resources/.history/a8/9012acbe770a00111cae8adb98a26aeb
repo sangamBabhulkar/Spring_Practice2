@@ -1,0 +1,17 @@
+package com.ipt.main;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.itp.beans.Student;
+
+public class Main {
+	public static void main(String args[])
+	{
+		ApplicationContext context = new AnnotationConfigApplicationContext();
+		
+		Student std = (Student)context.getBean("student");
+		std.display();
+		
+	}
+}

@@ -1,0 +1,32 @@
+package com.itp.beans;
+
+public class Student {
+	private String name;
+	private int marks;
+	private String city;
+	
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public int getMarks() {
+		return marks;
+	}
+	public void setMarks(int marks) {
+		this.marks = marks;
+	}
+	public String getCity() {
+		return city;
+	}
+	public void setCity(String city) {
+		this.city = city;
+	}
+	public void display()
+	{
+		System.out.println("name is :"+name);
+		System.out.println("marks no is "+marks);
+		System.out.println("City is "+city);
+	}
+}

@@ -1,0 +1,11 @@
+package com.itp.main;
+
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class Main {
+	public static void main(String args[])
+	{
+		String config_loc = "/com/itp/applicationContext.xml";
+		  ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext( config_loc);
+	}
+}
